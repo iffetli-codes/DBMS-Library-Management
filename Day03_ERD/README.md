@@ -23,6 +23,9 @@ The system contains 14 main entities:
 12. FINE_TYPES
 13. FINES
 14. PAYMENTS
+
+
+
       
  3. Primary Keys:
 Each entity has a primary key to uniquely identify its records.
@@ -34,7 +37,6 @@ Examples:
 - circulation_id in CIRCULATION
         
  4. Foreign Keys:
-
 Foreign keys establish relationships between database tables.
 
 Examples:
