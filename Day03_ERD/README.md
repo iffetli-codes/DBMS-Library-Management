@@ -23,7 +23,7 @@ The system contains 14 main entities:
 12. FINE_TYPES
 13. FINES
 14. PAYMENTS
-       ----------------------------------------------------
+      
  3. Primary Keys:
 Each entity has a primary key to uniquely identify its records.
 Examples:
@@ -32,7 +32,7 @@ Examples:
 - author_id in AUTHORS
 - copy_id in BOOK_COPIES
 - circulation_id in CIRCULATION
-        ---------------------------------------------------
+        
  4. Foreign Keys:
 
 Foreign keys establish relationships between database tables.
@@ -44,7 +44,7 @@ Examples:
 - location_id connects BOOK_COPIES with LOCATIONS.
 - member_id connects CIRCULATION with MEMBERS.
 - fine_id connects PAYMENTS with FINES.
-    -------------------------------------------------
+    
  5. Database Relationships:
 One-to-Many (1:M)
 
@@ -72,10 +72,9 @@ A circulation record may generate zero or one fine.
 - Circulation maintains borrowing and returning history.
 - Fines and payments are maintained separately.
 - Fine rates are maintained in FINE_TYPES.
-      ------------------------------------------------
+      
  7. Expected Outcome:
 The ERD provides a structured foundation for implementing the University Library Management System using Oracle Database and Oracle APEX.
 It will be used for relational schema development, normalization, SQL table creation, and database implementation.
 
-**Day 03 Status:** ERD Design  
-**Project:** University Library Management System
+
